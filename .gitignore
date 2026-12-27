@@ -1,0 +1,25 @@
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
+*.pid
+.env
+.env.*
+!.env.example
+**/application-local.*
+**/target/
+**/node_modules/
+**/dist/
+**/.next/
+*.tsbuildinfo
+next-env.d.ts
+.data/
+*.mv.db
+*.trace.db
+coverage/
+playwright-report/
+test-results/
+
+# Next.js generates version-specific guidance during local development.
+/frontend/AGENTS.md
