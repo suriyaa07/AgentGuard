@@ -1,0 +1,31 @@
+{
+  "name": "agentguard-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 5174",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 5174",
+    "lint": "oxlint src"
+  },
+  "dependencies": {
+    "next": "^16.2.0",
+    "@fontsource-variable/dm-sans": "^5.2.0",
+    "lucide-react": "^0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "typescript": "~5.9.3",
+    "oxlint": "1.97.0"
+  }
+}

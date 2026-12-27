@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+if [[ "$(uname -s)" == Darwin ]]; then
+  export JAVA_HOME="$(/usr/libexec/java_home -v 21)"
+fi
+export NEXT_TELEMETRY_DISABLED=1
+if [[ ! -d frontend/node_modules ]]; then
+  (cd frontend && npm ci)
+fi
+(cd backend && ./mvnw -B -ntp -DskipTests package)
+exec node scripts/start.mjs
